@@ -1,0 +1,13 @@
+# MCP SDK
+mcp>=1.0.0
+
+# Google GenAI SDK (new SDK, v0.2+)
+google-genai>=0.2.0
+
+# GCP Client Libraries
+google-cloud-logging>=3.10.0
+google-cloud-monitoring>=2.21.0
+
+# Async support
+anyio>=4.0.0
+
